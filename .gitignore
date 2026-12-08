@@ -1,0 +1,37 @@
+# Harbor job outputs (keep the ones you cite in authoring/evidence/raw/)
+jobs/
+trials/
+runs/
+harbor-output/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# R
+.Rhistory
+.RData
+.Rproj.user/
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Secrets
+.env
+.env.*
+*.pem
+*.key
+credentials*.json
+
+# Scratch
+tmp/
+scratch/
+*.log
+!tasks/**/authoring/evidence/raw/**/*.log
