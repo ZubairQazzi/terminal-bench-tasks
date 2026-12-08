@@ -1,5 +1,0 @@
-[project]
-name = "test-regroup"
-version = "1.0.0"
-requires-python = ">=3.10,<3.15"
-dependencies = ["probe-base==1.0.0", "probe-wheel==1.0.0; (python_full_version >= '3.13' or sys_platform == 'linux') and os_name == 'nt'"]

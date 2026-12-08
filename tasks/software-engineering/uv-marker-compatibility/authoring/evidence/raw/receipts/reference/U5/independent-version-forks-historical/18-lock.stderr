@@ -1,5 +1,0 @@
-Using CPython 3.11.2 interpreter at: /usr/bin/python3
-Resolved 7 packages in 76ms
-error: The lockfile at `uv.lock` needs to be updated, but `--locked` was provided.
-
-hint: To update the lockfile, run `uv lock`.

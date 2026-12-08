@@ -1,5 +1,0 @@
-[project]
-name = "test-regroup"
-version = "1.0.0"
-requires-python = ">=3.10,<3.15"
-dependencies = ["ledger-ui==1.0.0", "ledger-csv==1.2.0", "ledger-backend==2.0.0; (sys_platform == 'win32' or python_full_version < '3.12') and os_name == 'posix'"]
