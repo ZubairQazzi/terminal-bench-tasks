@@ -1,0 +1,80 @@
+{
+  "alternative-1": {
+    "format_clippy_tests": {
+      "clippy-product-features": 0,
+      "format": 0,
+      "test-marker": 0
+    },
+    "leaf_sha256": "14fecb3e028beb751ae1be1db5cb5afcb0aa62d05cf57f58893b9c71819784c5",
+    "marker_tests": 151,
+    "protected": {
+      "marker::tree::test::isop_platform_exclusions": {
+        "executed": true,
+        "exit": 0,
+        "pass": true
+      },
+      "marker::tree::test::isop_version_range_bounds_roundtrip": {
+        "executed": true,
+        "exit": 0,
+        "pass": true
+      },
+      "marker::tree::test::test_combined_disjointness": {
+        "executed": true,
+        "exit": 0,
+        "pass": true
+      }
+    }
+  },
+  "original": {
+    "format_clippy_tests": {
+      "clippy-product-features": 0,
+      "format": 0,
+      "test-marker": 0
+    },
+    "leaf_sha256": "14fecb3e028beb751ae1be1db5cb5afcb0aa62d05cf57f58893b9c71819784c5",
+    "marker_tests": 151,
+    "protected": {
+      "marker::tree::test::isop_platform_exclusions": {
+        "executed": true,
+        "exit": 0,
+        "pass": true
+      },
+      "marker::tree::test::isop_version_range_bounds_roundtrip": {
+        "executed": true,
+        "exit": 0,
+        "pass": true
+      },
+      "marker::tree::test::test_combined_disjointness": {
+        "executed": true,
+        "exit": 0,
+        "pass": true
+      }
+    }
+  },
+  "reference-1": {
+    "format_clippy_tests": {
+      "clippy-product-features": 0,
+      "format": 0,
+      "test-marker": 0
+    },
+    "leaf_sha256": "14fecb3e028beb751ae1be1db5cb5afcb0aa62d05cf57f58893b9c71819784c5",
+    "marker_tests": 151,
+    "protected": {
+      "marker::tree::test::isop_platform_exclusions": {
+        "executed": true,
+        "exit": 0,
+        "pass": true
+      },
+      "marker::tree::test::isop_version_range_bounds_roundtrip": {
+        "executed": true,
+        "exit": 0,
+        "pass": true
+      },
+      "marker::tree::test::test_combined_disjointness": {
+        "executed": true,
+        "exit": 0,
+        "pass": true
+      }
+    }
+  }
+}

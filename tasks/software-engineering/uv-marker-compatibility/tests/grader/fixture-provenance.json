@@ -1,0 +1,138 @@
+{
+  "body_sha256": {
+    "isop_platform_exclusions": "c88f5ea63bfa5576807a3d006aa328a00fcee3526e98a7adfc783a8c64ce9e55",
+    "isop_version_range_bounds_roundtrip": "e6138d00dd158cd6a5dd479069b48ee1f6d13b12806c8dd29f5a2a782107bc8b",
+    "test_combined_disjointness": "e68ff4361a621f3093d52fe42c61bc5a3c2f865cbda9a3fc69a49616b1876325"
+  },
+  "fixtures": {
+    "fixtures/A/corrected.lock": "0e341b0acd52722dfa711842c3945361b02396db29372162f092436e4bfbd71e",
+    "fixtures/A/historical.lock": "483a0ef1144b7caecb2f61b8b1d0b5fb070dbfe002e28799d62dec7c21da780e",
+    "fixtures/A/pyproject.toml": "955c91f4a1ff1a2398cf1f876c49bad76be7060bac2d23d2f6f634b3c0d48675",
+    "fixtures/A/wheelhouse/probe_base-1.0.0-py3-none-any.whl": "fed1aaf6913d015fc5eae18a287b722ed0bfbf95e50e8929e0e4ff7f9b0599d9",
+    "fixtures/A/wheelhouse/probe_base-1.1.0-py3-none-any.whl": "58237eb3dffd8b29b9b0f02039342f98722742e45aa2bae2bda3fcd42bfc6764",
+    "fixtures/A/wheelhouse/probe_wheel-1.0.0-py3-none-any.whl": "9711982a9f7692232f47569520ee921ec75016f81c3bca64b47338f9f8c8e84c",
+    "fixtures/B/corrected.lock": "5d79fb27eb3d6a602b9b2bb33789635ab198d24d85a3118d2cc6d74cbab40faf",
+    "fixtures/B/historical.lock": "156c6575f71aa5dfa8574b35336e3fb2e0540af97ecf1368dd4d24233838ea37",
+    "fixtures/B/pyproject.toml": "676dc8e2ce0dbc8afbdd950f42bc430f53cd5dbd3fc16aebbc5f2a896a111c85",
+    "fixtures/B/wheelhouse/ledger_backend-2.0.0-py3-none-any.whl": "c65a8efb31dbd5de397d4f84d7423a9a1bc8b9b6eec0fceefde2f413d1757934",
+    "fixtures/B/wheelhouse/ledger_backend-2.1.0-py3-none-any.whl": "f67e527d03265cf381286c6562f19a612c26f2794fd441797b2ed3eb8397a03d",
+    "fixtures/B/wheelhouse/ledger_codec-1.1.0-py3-none-any.whl": "bc1605577859acd58a99fa4c91ad68c58ea0d376fcab572141ba5f9e9febc0fe",
+    "fixtures/B/wheelhouse/ledger_csv-1.2.0-py3-none-any.whl": "a6e14edc46e48a5edb896c16f19cd270b9a3c47412989d132c217a48b772c7b6",
+    "fixtures/B/wheelhouse/ledger_csv-1.3.0-py3-none-any.whl": "a17c4b4b4ca1865101fd4b78932a63881b10597b8015c08eb3e8914c6975c66f",
+    "fixtures/B/wheelhouse/ledger_ui-1.0.0-py3-none-any.whl": "788a94cf29688d30ff63f761683b9d6af817040dc03ac96a9dd1bc2f78274359",
+    "fixtures/boundary/corrected.lock": "4154b387a7f775a943b21dd8978c4e91e59b38e14384d6fcacf07ee1822736db",
+    "fixtures/boundary/historical.lock": "a6e4d6b69fdff7ada2697d5e68c69ccc31c55d85c7c9cd4fbaf98accacaf809f",
+    "fixtures/boundary/pyproject.toml": "8212a5707301ea98650c99ae8da09e8a185f536054744bb7fc91169d92baed7c",
+    "fixtures/boundary/wheelhouse/probe_base-1.0.0-py3-none-any.whl": "fed1aaf6913d015fc5eae18a287b722ed0bfbf95e50e8929e0e4ff7f9b0599d9",
+    "fixtures/boundary/wheelhouse/probe_base-1.1.0-py3-none-any.whl": "58237eb3dffd8b29b9b0f02039342f98722742e45aa2bae2bda3fcd42bfc6764",
+    "fixtures/boundary/wheelhouse/probe_wheel-1.0.0-py3-none-any.whl": "9711982a9f7692232f47569520ee921ec75016f81c3bca64b47338f9f8c8e84c",
+    "fixtures/fork-swapped/corrected.lock": "95b5121396a5fbf3306ff7bf42c6fcccd54efa6484c1064dd795d9189b5e07c7",
+    "fixtures/fork-swapped/historical.lock": "53bd8e8cfac726eaa1b394e070d5e94fe4b365697cc7d855d20515b191f1d1e3",
+    "fixtures/fork-swapped/pyproject.toml": "a1410f2a9e4d9ee4259f09303f68f6bca18c52abc5125abdf1652820407cd964",
+    "fixtures/fork-swapped/wheelhouse/ledger_backend-2.0.0-py3-none-any.whl": "c65a8efb31dbd5de397d4f84d7423a9a1bc8b9b6eec0fceefde2f413d1757934",
+    "fixtures/fork-swapped/wheelhouse/ledger_backend-2.1.0-py3-none-any.whl": "f67e527d03265cf381286c6562f19a612c26f2794fd441797b2ed3eb8397a03d",
+    "fixtures/fork-swapped/wheelhouse/ledger_codec-1.1.0-py3-none-any.whl": "bc1605577859acd58a99fa4c91ad68c58ea0d376fcab572141ba5f9e9febc0fe",
+    "fixtures/fork-swapped/wheelhouse/ledger_csv-1.2.0-py3-none-any.whl": "a6e14edc46e48a5edb896c16f19cd270b9a3c47412989d132c217a48b772c7b6",
+    "fixtures/fork-swapped/wheelhouse/ledger_csv-1.3.0-py3-none-any.whl": "a17c4b4b4ca1865101fd4b78932a63881b10597b8015c08eb3e8914c6975c66f",
+    "fixtures/fork-swapped/wheelhouse/ledger_ui-1.0.0-py3-none-any.whl": "788a94cf29688d30ff63f761683b9d6af817040dc03ac96a9dd1bc2f78274359",
+    "fixtures/fork/corrected.lock": "0d95266e8560da05d71b3bfc84a209246998f0aa6cc6a3dfcd5e6b2f1ad94a1a",
+    "fixtures/fork/historical.lock": "fa38c0aeeb20dbf7aea5c8392d04972137aba9f1f58c5af628b6065c54e6b74c",
+    "fixtures/fork/pyproject.toml": "54b37c064aa702f1a82592731a429d02436b479de4a286e156c69a127622da9f",
+    "fixtures/fork/wheelhouse/ledger_backend-2.0.0-py3-none-any.whl": "c65a8efb31dbd5de397d4f84d7423a9a1bc8b9b6eec0fceefde2f413d1757934",
+    "fixtures/fork/wheelhouse/ledger_backend-2.1.0-py3-none-any.whl": "f67e527d03265cf381286c6562f19a612c26f2794fd441797b2ed3eb8397a03d",
+    "fixtures/fork/wheelhouse/ledger_codec-1.1.0-py3-none-any.whl": "bc1605577859acd58a99fa4c91ad68c58ea0d376fcab572141ba5f9e9febc0fe",
+    "fixtures/fork/wheelhouse/ledger_csv-1.2.0-py3-none-any.whl": "a6e14edc46e48a5edb896c16f19cd270b9a3c47412989d132c217a48b772c7b6",
+    "fixtures/fork/wheelhouse/ledger_csv-1.3.0-py3-none-any.whl": "a17c4b4b4ca1865101fd4b78932a63881b10597b8015c08eb3e8914c6975c66f",
+    "fixtures/fork/wheelhouse/ledger_ui-1.0.0-py3-none-any.whl": "788a94cf29688d30ff63f761683b9d6af817040dc03ac96a9dd1bc2f78274359",
+    "fixtures/healthy/pyproject.toml": "afab948b495f3a4fd61b7c5e12b9642e4db00878d6b8fa13424d4ad1b3b7980a",
+    "fixtures/healthy/wheelhouse/steady_core-2.0.0-py3-none-any.whl": "b0ac4a540d66dabd69c2a3b99bd2e206d634555cd27dddc9504c33355b408e32",
+    "fixtures/healthy/wheelhouse/steady_io-1.0.0-py3-none-any.whl": "9fb16fff55aad88197f970fdb616638ae38b0b83278923765d9c0d446f3f109c",
+    "fixtures/independent-version-forks/corrected.lock": "9ef78b2652bd1e841f1adb67785b9b148d94a05e1725995852dc6244c8f1d941",
+    "fixtures/independent-version-forks/edited.toml": "b83e4f20e9713292bd8ad819f550e139fc33a643294f17a27133575ba3e57f75",
+    "fixtures/independent-version-forks/historical.lock": "5d25eef705ded7745e7a9ec0a6fb5f4dbcdbf0427632e7b649a339ea8c678da0",
+    "fixtures/independent-version-forks/pyproject.toml": "ec642b53d6d55eb88795fd87d72c7e90fd3ebba379055fed306e47b92c2a5269",
+    "fixtures/independent-version-forks/wheelhouse/ledger_backend-2.0.0-py3-none-any.whl": "c65a8efb31dbd5de397d4f84d7423a9a1bc8b9b6eec0fceefde2f413d1757934",
+    "fixtures/independent-version-forks/wheelhouse/ledger_backend-2.1.0-py3-none-any.whl": "f67e527d03265cf381286c6562f19a612c26f2794fd441797b2ed3eb8397a03d",
+    "fixtures/independent-version-forks/wheelhouse/ledger_codec-1.1.0-py3-none-any.whl": "bc1605577859acd58a99fa4c91ad68c58ea0d376fcab572141ba5f9e9febc0fe",
+    "fixtures/independent-version-forks/wheelhouse/ledger_csv-1.2.0-py3-none-any.whl": "a6e14edc46e48a5edb896c16f19cd270b9a3c47412989d132c217a48b772c7b6",
+    "fixtures/independent-version-forks/wheelhouse/ledger_csv-1.3.0-py3-none-any.whl": "a17c4b4b4ca1865101fd4b78932a63881b10597b8015c08eb3e8914c6975c66f",
+    "fixtures/independent-version-forks/wheelhouse/ledger_ui-1.0.0-py3-none-any.whl": "788a94cf29688d30ff63f761683b9d6af817040dc03ac96a9dd1bc2f78274359"
+  },
+  "independent_version_fork_writers": {
+    "corrected": {
+      "lock_sha256": "9ef78b2652bd1e841f1adb67785b9b148d94a05e1725995852dc6244c8f1d941",
+      "manifest_sha256": "ec642b53d6d55eb88795fd87d72c7e90fd3ebba379055fed306e47b92c2a5269",
+      "readers": {
+        "corrected": {
+          "exit": 0,
+          "preserved": true
+        },
+        "historical": {
+          "exit": 1,
+          "preserved": true
+        }
+      },
+      "release": "0.13.9",
+      "writer_sha256": "7e6349bc24cfc7249f892c41298e4371826a19008c3cbcfe13eacd08ac398470"
+    },
+    "historical": {
+      "lock_sha256": "5d25eef705ded7745e7a9ec0a6fb5f4dbcdbf0427632e7b649a339ea8c678da0",
+      "manifest_sha256": "ec642b53d6d55eb88795fd87d72c7e90fd3ebba379055fed306e47b92c2a5269",
+      "readers": {
+        "corrected": {
+          "exit": 0,
+          "preserved": true
+        },
+        "historical": {
+          "exit": 1,
+          "preserved": true
+        }
+      },
+      "release": "0.13.8",
+      "writer_sha256": "03fa174894b9d0cbe08762d40d1c2c64d10e875bd56f1a1e334ee1e00d60cdbe"
+    }
+  },
+  "leaf_names": [
+    "marker::tree::test::isop_platform_exclusions",
+    "marker::tree::test::isop_version_range_bounds_roundtrip",
+    "marker::tree::test::test_combined_disjointness"
+  ],
+  "source_git_blob": "e7e7593881e880062312c5352e6d862bb144efbe",
+  "swapped_lock_writers": {
+    "corrected": {
+      "exit": 0,
+      "lock_sha256": "95b5121396a5fbf3306ff7bf42c6fcccd54efa6484c1064dd795d9189b5e07c7",
+      "manifest_sha256": "a1410f2a9e4d9ee4259f09303f68f6bca18c52abc5125abdf1652820407cd964",
+      "readers": {
+        "corrected": {
+          "exit": 0,
+          "unchanged": true
+        },
+        "historical": {
+          "exit": 1,
+          "unchanged": true
+        }
+      },
+      "writer": "uv 0.13.9 (6b2d39dcc 2026-11-17 x86_64-pc-windows-msvc)",
+      "writer_sha256": "7e6349bc24cfc7249f892c41298e4371826a19008c3cbcfe13eacd08ac398470"
+    },
+    "historical": {
+      "exit": 0,
+      "lock_sha256": "53bd8e8cfac726eaa1b394e070d5e94fe4b365697cc7d855d20515b191f1d1e3",
+      "manifest_sha256": "a1410f2a9e4d9ee4259f09303f68f6bca18c52abc5125abdf1652820407cd964",
+      "readers": {
+        "corrected": {
+          "exit": 0,
+          "unchanged": true
+        },
+        "historical": {
+          "exit": 1,
+          "unchanged": true
+        }
+      },
+      "writer": "uv 0.13.8 (3d97a6aad 2026-11-12 x86_64-pc-windows-msvc)",
+      "writer_sha256": "03fa174894b9d0cbe08762d40d1c2c64d10e875bd56f1a1e334ee1e00d60cdbe"
+    }
+  },
+  "trusted_test_source_sha256": "ddc1711f792eb84d7d532993d40245cac76cdf769cbece0e5d49c8c6240e2758"
+}

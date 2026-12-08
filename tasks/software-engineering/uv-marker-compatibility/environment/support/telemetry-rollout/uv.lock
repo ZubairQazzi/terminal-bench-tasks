@@ -1,0 +1,45 @@
+version = 1
+revision = 5
+requires-python = ">=3.10, <3.15"
+
+[[package]]
+name = "telemetry-console"
+version = "2.4.0"
+source = { registry = "wheelhouse" }
+dependencies = [
+    { name = "telemetry-core" },
+]
+wheels = [
+    { path = "telemetry_console-2.4.0-py3-none-any.whl" },
+]
+
+[[package]]
+name = "telemetry-core"
+version = "1.6.0"
+source = { registry = "wheelhouse" }
+wheels = [
+    { path = "telemetry_core-1.6.0-py3-none-any.whl" },
+]
+
+[[package]]
+name = "telemetry-native"
+version = "0.7.0"
+source = { registry = "wheelhouse" }
+wheels = [
+    { path = "telemetry_native-0.7.0-py3-none-any.whl" },
+]
+
+[[package]]
+name = "telemetry-rollout"
+version = "0.1.0"
+source = { virtual = "." }
+dependencies = [
+    { name = "telemetry-console" },
+    { name = "telemetry-native", marker = "(python_full_version >= '3.12' and os_name == 'nt') or (os_name == 'nt' and sys_platform == 'linux')" },
+]
+
+[package.metadata]
+requires-dist = [
+    { name = "telemetry-console", specifier = "==2.4.0" },
+    { name = "telemetry-native", marker = "(python_full_version >= '3.12' and os_name == 'nt') or (os_name == 'nt' and sys_platform == 'linux')", specifier = "==0.7.0" },
+]

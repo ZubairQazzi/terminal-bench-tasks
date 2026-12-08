@@ -17,11 +17,16 @@ terminal-bench-science-tasks/
 │   │   └── transcriptomics/
 │   ├── chemistry/
 │   ├── physics/
-│   └── earth-sciences/
+│   ├── earth-sciences/
+│   └── software-engineering/   reference packages, e.g. the uv golden task
 └── .github/pull_request_template.md
 ```
 
 A task lives at `tasks/<domain>/[<subfield>/]<task-name>/`, for example `tasks/biology/transcriptomics/<task-name>/`. To add a domain or subfield that does not exist yet, create the folder in the same pull request as its first task.
+
+## Reference task
+
+[`tasks/software-engineering/uv-marker-compatibility`](tasks/software-engineering/uv-marker-compatibility) is a client-approved golden task. Use it as a worked example of a complete package: its README, grader and `authoring/evidence/`. Its large archives are stored in Git LFS, and its own `.gitattributes` keeps every file byte-identical to the calibrated package (graded-content digest `4fe1dbfd93fa10cb37dc4b96a28d2cec737eb95b513ca9303158d6c70397d6ad`).
 
 ## What a task folder contains
 
